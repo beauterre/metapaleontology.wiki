@@ -24,7 +24,7 @@ One of the earliest dinosaur reconstructions, Iguanodon was famously reconstruct
 | Year / Period | Image / Reconstruction | Description / Significance |
 |---------------|----------------------|----------------------------|
 | 1825 | *(no complete image)* | Gideon Mantell describes Iguanodon based on limited fossils; posture unknown. |
-| 1854–1855 | ![Crystal Palace Iguanodon](https://upload.wikimedia.org/wikipedia/commons/0/02/Crystal_Palace_Dinosaurs_IGUANODON.jpg) | Benjamin Waterhouse Hawkins’ Crystal Palace sculptures depict Iguanodon as a heavy, slow quadruped with a nose horn. This becomes the public and scientific standard. |
+| 1854–1855 | ![Crystal Palace Iguanodon](Iguanodon_1-1364399003.jpeg) | Benjamin Waterhouse Hawkins’ Crystal Palace sculptures depict Iguanodon as a heavy, slow quadruped with a nose horn. This becomes the public and scientific standard. |
 | Late 19th – mid 20th century | *(typical textbook/museum reconstructions)* | Iguanodon widely shown as a sprawling quadruped; few questioned posture due to incomplete skeletons. |
 | 1960s–1970s | ![Modern Iguanodon](https://github.com/beauterre/metapaleontology/raw/main/iguanodon_old_vs_new_by_demigod64_dew7req-pre-3157646509.jpg) | New fossil discoveries and biomechanical analysis reveal Iguanodon was **facultatively bipedal**, capable of rearing and moving upright; Dinosaur Renaissance begins updating reconstructions. |
 | 1980s–present | *(modern skeletal mounts and paleoart)* | Consensus posture shows Iguanodon as upright, dynamic, and occasionally quadrupedal; tail held off the ground, reflecting more accurate locomotion and anatomy. |
