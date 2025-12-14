@@ -43,6 +43,11 @@ This finding expanded the scientific picture:
 
 Here, *evidence* reconfigured not just anatomy, but **the very ontology of the group**.
 
+Modern genetic and developmental research supports the idea that **feathers and scales share a common developmental basis**, and that relatively minor changes in gene networks can shift integumentary outcomes in living archosaurs. Experimental work in chicken embryos has shown that **activating key developmental pathways such as the Sonic hedgehog (Shh) signalling cascade can cause scales on the legs to develop as feathers instead, revealing the latent potential for feather‑like structures in the same skin region where scales normally form**. This suggests that proto‑feathers arise from modifications of ancestral skin‑appendage programs rather than requiring wholly novel structures. Such experiments provide a living analog for how **simple filamentous proto‑feathers could have arisen on dinosaur skin via changes in the timing or expression of a few genes**, complementing the fossil evidence for filamentous integument in theropods and their relatives. ([ScienceDaily](https://www.sciencedaily.com/releases/2023/05/230518120111.htm?utm_source=chatgpt.com))
+
+Another line of research has identified specific chicken genes involved in the fine morphogenesis of feather structures, such as a newly described factor (PBCF) that plays a role in forming the **branched barbules essential to pennaceous feathers** — a level of detail that underscores how feather complexity can be incrementally shaped by conserved genetic pathways that distinguish feathers from scales. These genetic insights reinforce the view that feathers are **highly modified scales at the developmental level**, and that the evolutionary transition from “scales only” to diverse feather types is achievable through relatively small shifts in developmental regulation. ([Okayama University](https://www.science.okayama-u.ac.jp/news/news_id20250123-1.html?utm_source=chatgpt.com))
+
+
 ---
 
 ## 3. The Shrink‑Wrapped Dinosaur and the Limits of Osteology
