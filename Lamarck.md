@@ -37,7 +37,7 @@ Jean-Baptiste Lamarck proposed that **traits acquired during an organism's lifet
 
 ---
 
-### 🦒 Why the Giraffe Isn’t a Genuine Epigenetic Example
+### 🦒!=🧬 Why the Giraffe Isn’t a Genuine Epigenetic Example
 
 Epigenetics refers to **heritable changes in gene expression** (e.g., DNA methylation, histone modification), without changes to the DNA sequence. These changes can sometimes be passed to a few subsequent generations in some organisms ([Science Focus](https://www.sciencefocus.com/nature/arent-epigenetic-effects-evidence-for-lamarckism?utm_source=chatgpt.com)).
 
