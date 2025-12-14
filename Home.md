@@ -47,7 +47,7 @@ Modern genetic and developmental research supports the idea that **feathers and 
 
 Another line of research has identified specific chicken genes involved in the fine morphogenesis of feather structures, such as a newly described factor (PBCF) that plays a role in forming the **branched barbules essential to pennaceous feathers** — a level of detail that underscores how feather complexity can be incrementally shaped by conserved genetic pathways that distinguish feathers from scales. These genetic insights reinforce the view that feathers are **highly modified scales at the developmental level**, and that the evolutionary transition from “scales only” to diverse feather types is achievable through relatively small shifts in developmental regulation. ([Okayama University](https://www.science.okayama-u.ac.jp/news/news_id20250123-1.html?utm_source=chatgpt.com))
 
-[View inducing scales and feathers figure](https://pubmed.ncbi.nlm.nih.gov/37196093/#&gid=article-figures&pid=fig-2-uid-1)
+![Inducing scales and feathers](https://github.com/beauterre/metapaleontology/raw/main/sciadv.adg9619-f2.jpg)
 
 
 ---
