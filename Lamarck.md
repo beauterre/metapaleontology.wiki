@@ -8,7 +8,7 @@ Jean-Baptiste Lamarck (1744–1829) was a pioneering French naturalist who propo
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Giraffe_standing.jpg" alt="Giraffe" width="300">
 
-A traditional illustration of Lamarckian evolution involves giraffes. Lamarck hypothesized that ancestral giraffes **stretched their necks to reach higher foliage**, and that this acquired trait was then passed to their descendants. While this mechanism was later rejected in favor of Darwinian natural selection, it served as an influential thought experiment in early evolutionary biology.
+A traditional illustration of Lamarckian evolution involves giraffes. Lamarck hypothesized that ancestral giraffes **stretched their necks to reach higher foliage**, and that this acquired trait was then passed to their descendants. While this mechanism was later rejected in favour of Darwinian natural selection, it served as an influential thought experiment in early evolutionary biology.
 
 ## Modern Perspective
 
@@ -23,10 +23,9 @@ These findings do not resurrect Lamarck’s mechanism exactly, but they **vindic
 
 ![Lamarck vs Darwin](https://github.com/beauterre/metapaleontology/raw/main/lamarck-darwin.png)
 
-Despite the ingenuity of his ideas, Lamarck was **ridiculed by many of his contemporaries**, while Charles Darwin quickly became the scientific darling of the 19th century. Darwin’s theory of natural selection was celebrated, widely disseminated, and integrated into textbooks, museums, and public imagination. As a result, **generations came to view evolution primarily through a Darwinian lens**, and Lamarckian ideas were dismissed as outdated or fanciful. 
+Despite the ingenuity of his ideas, Lamarck was **ridiculed by many of his contemporaries**, while Charles Darwin quickly became the scientific darling of the 19th century. Darwin’s theory of natural selection was celebrated, widely disseminated, and integrated into textbooks, museums, and public imagination. As a result, **generations came to view evolution primarily through a Darwinian lens**, and Lamarckian ideas were dismissed as outdated or fanciful.
 
 This illustrates how **scientific “fashion” can shape the perception of truth**: the first compelling explanation to gain cultural and institutional traction often dominates, regardless of later evidence, leaving alternative insights underappreciated until new methodologies, like epigenetics, reveal their relevance.
-
 
 ---
 
@@ -34,9 +33,7 @@ This illustrates how **scientific “fashion” can shape the perception of trut
 
 ### 🦒 Classical Lamarckian Giraffe
 
-Jean-Baptiste Lamarck (1744–1829) proposed that **traits acquired during an organism's lifetime could be inherited**. A famous illustration is the giraffe: ancestors supposedly **stretched their necks to reach higher foliage**, and this acquired trait was then passed to their offspring. While this mechanism was later rejected in favor of Darwinian natural selection, it served as a compelling thought experiment demonstrating **environmentally induced changes as a potential driver of evolution**.
-
-![Giraffe](https://upload.wikimedia.org/wikipedia/commons/9/9f/Giraffe_standing.jpg)
+Jean-Baptiste Lamarck proposed that **traits acquired during an organism's lifetime could be inherited**. A famous illustration is the giraffe: ancestors supposedly **stretched their necks to reach higher foliage**, and this acquired trait was then passed to their offspring. While this mechanism was later rejected in favour of Darwinian natural selection, it served as a compelling thought experiment demonstrating **environmentally induced changes as a potential driver of evolution**.
 
 ---
 
@@ -80,5 +77,3 @@ Scientists typically distinguish between:
 ### 💡 Speculative Note: Lingering Bias
 
 However, it is worth noting that the discovery of epigenetics and some of the initial skepticism surrounding it may reflect a **residual bias rooted in the historical Lamarck–Darwin conflict**. For over a century, Lamarckian ideas were dismissed as naïve or fanciful, while Darwinian natural selection became the scientific orthodoxy. This longstanding **favoritism for Darwinian explanations** may have influenced how quickly the scientific community accepted epigenetic phenomena as legitimate contributors to inheritance. In other words, the **social memory of earlier debates continues to shape which new findings are embraced or resisted**, illustrating how the history of science can leave subtle but persistent traces on contemporary interpretation.
-
-
