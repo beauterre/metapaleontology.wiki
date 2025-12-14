@@ -67,15 +67,23 @@ The history of dinosaur science — from tail‑dragging reptiles to feathered, 
 
 ---
 
+
 ## 6. Translating to Other Disciplines
 
-Dinosaur metapaleontology is a specific case of a general pattern in science:
+Dinosaur metapaleontology is a specific case of a general pattern in science: methods, assumptions, and prevailing paradigms shape the facts we accept — and sometimes blind us to alternative possibilities.
 
 - **Climate science vs. models:** Numerical models constrain but do not determine future climate reality.  
 - **Genomics vs. phenotype:** Genetic data explain constraints and possibilities but do not fully predict organismal form.  
-- **Economic modeling:** Built on assumptions that can shape policy outcomes as much as empirical data.
+- **Economic modeling:** Built on assumptions that can shape policy outcomes as much as empirical data.  
 
-In each case, *the methods we use shape the facts we generate*. Just as with dinosaurs, **awareness of our lenses — and their limits — is essential to robust inference**.
+A particularly striking example comes from **epigenetics**, which reopened debates once thought settled between **Lamarckian and Darwinian mechanisms**:
+
+- **Historical context:** Jean-Baptiste Lamarck proposed that acquired traits could be inherited, but his ideas were dismissed in favor of Darwinian natural selection. Darwin, the scientific darling of the 19th century, shaped generations’ understanding of evolution, effectively marginalizing Lamarck.  
+- **Modern evidence:** Epigenetic mechanisms (DNA methylation, histone modification, small RNAs) demonstrate that **environmentally induced changes can influence gene expression across generations**, a phenomenon Lamarck had intuitively predicted.  
+- **Implications:** Lamarck was not “wrong” in principle — he was **unfashionable** and lacked the mechanistic evidence Darwin had. Epigenetics quietly vindicates the idea that inheritance can be more flexible than classical genetics allowed, reshaping how we interpret evolutionary change. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Epigenetics?utm_source=chatgpt.com))
+
+In both paleontology and biology, this demonstrates that **the social and methodological framing of a scientific problem can deeply influence which “facts” are recognized, remembered, and acted upon**. It underscores the lesson that **scientific truths are provisional, filtered through lenses that evolve over time**.
+
 
 ---
 
