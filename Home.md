@@ -1,4 +1,5 @@
-# Metapaleontology: How We Make and Remake the Past ; and Ourselves
+# Metapaleontology: 
+# How We Make and Remake the Past... and Ourselves
 
 
 [![Paradigm Shifts](https://img.youtube.com/vi/M4oOxADWYF0/0.jpg)](https://www.youtube.com/watch?v=M4oOxADWYF0)
