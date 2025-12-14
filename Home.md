@@ -127,7 +127,7 @@ Dinosaur metapaleontology is a specific case of a general pattern in science: me
 
 A particularly striking example comes from **epigenetics**, which reopened debates once thought settled between **Lamarckian and Darwinian mechanisms**:
 
-- **Historical context:** Jean-Baptiste Lamarck proposed that acquired traits could be inherited, but his ideas were dismissed in favor of Darwinian natural selection. Darwin, the scientific darling of the 19th century, shaped generations’ understanding of evolution, effectively marginalizing Lamarck.  
+- **Historical context:** [[Jean-Baptiste Lamarck|Lamarck]] proposed that acquired traits could be inherited, but his ideas were dismissed in favor of Darwinian natural selection. Darwin, the scientific darling of the 19th century, shaped generations’ understanding of evolution, effectively marginalizing Lamarck.  
 - **Modern evidence:** Epigenetic mechanisms (DNA methylation, histone modification, small RNAs) demonstrate that **environmentally induced changes can influence gene expression across generations**, a phenomenon Lamarck had intuitively predicted.  
 - **Implications:** Lamarck was not “wrong” in principle; he was **unfashionable** and lacked the mechanistic evidence Darwin had. Epigenetics quietly vindicates the idea that inheritance can be more flexible than classical genetics allowed, reshaping how we interpret evolutionary change. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Epigenetics?utm_source=chatgpt.com))
 
