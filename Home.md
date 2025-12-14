@@ -19,12 +19,18 @@ A classic formulation of this idea comes from philosophy of science: **Kuhn’s 
 
 One of the earliest dinosaur reconstructions, Iguanodon was famously reconstructed as a **slow, sprawling quadruped** — an interpretation now known to be incorrect. This image illustrates how early paleontologists attempted to assemble fossil skeletons without modern understanding of posture, locomotion, or behavior.
 
-![Iguanodon old vs new](https://github.com/beauterre/metapaleontology/raw/main/iguanodon_old_vs_new_by_demigod64_dew7req-pre-3157646509.jpg)
+## The Half-Life of Scientific Facts
+
+As the Iguanodon timeline illustrates, each major reconstruction error—such as the sprawling quadrupedal posture—**lingers for decades, even after evidence begins to accumulate against it**. Early interpretations become entrenched in textbooks, museum displays, and public imagination, creating a “cultural inertia” that slows the adoption of corrected ideas.  
+
+This phenomenon can be thought of as the **half-life of scientific facts**: the time it takes for an outdated or incorrect idea to be replaced by the more accurate understanding. In paleontology, half-lives are long because fossils are incomplete, reconstructions are highly interpretive, and visual depictions influence perception as much as written evidence. Similar dynamics occur across sciences, from medicine to climate modeling, where evidence may accumulate but **old paradigms persist until they are decisively challenged**.
+
+
 
 | Year / Period | Image / Reconstruction | Description / Significance |
 |---------------|----------------------|----------------------------|
 | 1825 | *(no complete image)* | Gideon Mantell describes Iguanodon based on limited fossils; posture unknown. |
-| 1854–1855 | ![Crystal Palace Iguanodon](Iguanodon_1-1364399003.jpeg) | Benjamin Waterhouse Hawkins’ Crystal Palace sculptures depict Iguanodon as a heavy, slow quadruped with a nose horn. This becomes the public and scientific standard. |
+| 1854–1855 | ![Crystal Palace Iguanodon](https://github.com/beauterre/metapaleontology/raw/main/Iguanodon_1-1364399003.jpeg) | Benjamin Waterhouse Hawkins’ Crystal Palace sculptures depict Iguanodon as a heavy, slow quadruped with a nose horn. This becomes the public and scientific standard. |
 | Late 19th – mid 20th century | *(typical textbook/museum reconstructions)* | Iguanodon widely shown as a sprawling quadruped; few questioned posture due to incomplete skeletons. |
 | 1960s–1970s | ![Modern Iguanodon](https://github.com/beauterre/metapaleontology/raw/main/iguanodon_old_vs_new_by_demigod64_dew7req-pre-3157646509.jpg) | New fossil discoveries and biomechanical analysis reveal Iguanodon was **facultatively bipedal**, capable of rearing and moving upright; Dinosaur Renaissance begins updating reconstructions. |
 | 1980s–present | *(modern skeletal mounts and paleoart)* | Consensus posture shows Iguanodon as upright, dynamic, and occasionally quadrupedal; tail held off the ground, reflecting more accurate locomotion and anatomy. |
