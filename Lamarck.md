@@ -79,6 +79,8 @@ However, it is worth noting that the discovery of epigenetics and some of the in
 
 In education, these biases persist even longer. Textbooks are mostly composed from other textbooks, and new research seeps in slowly. As a result, students often **learn a lagging version of science**, where outdated interpretations linger and the pace of scientific discovery is not reflected. In many ways, conventional education is **education in ignorance**, constrained by the cumulative inertia of prior interpretations. This illustrates how the **social memory of earlier debates continues to shape which findings are embraced or resisted**, leaving subtle but persistent traces on contemporary understanding.
 
+The table illustrates that over roughly 250 years, the core concept that environmental factors can influence heritable traits lingered at the margins, repeatedly dismissed by prevailing scientific fashions.
+
 | Year | Figure / Event | Idea | Reception / Resistance |
 |------|----------------|------|----------------------|
 | 1744–1829 | Jean-Baptiste Lamarck | Traits acquired during an organism's lifetime can be inherited | Ridiculed by contemporaries; overshadowed by early naturalists favouring fixity of species |
