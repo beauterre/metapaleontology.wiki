@@ -33,7 +33,7 @@ This was not merely a new painting style — it was a **paradigm shift** that re
 |-----------------------|---|------------------|
 | ![Early dinosaur reconstruction](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.guim.co.uk%2Fimg%2Fmedia%2F391b6cd656197bc884924c65f5e3c4f7eeffe7a3%2F0_101_1954_1173%2Fmaster%2F1954.jpg%3Fwidth%3D1200%26height%3D1200%26quality%3D85%26auto%3Dformat%26fit%3Dcrop%26s%3D1c07e57c4b2dac3aaf966231eaf1c68e&f=1&nofb=1&ipt=934ba9ffdc4a92523968d6137630ef5355125e79f48e99447969a198449515f5) | → | ![Feathered dinosaur reconstruction](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpreview.redd.it%2Freconstruction-of-sinosauropteryx-prima-the-first-feathered-v0-oyn1y63if7ta1.jpg%3Fwidth%3D2000%26format%3Dpjpg%26auto%3Dwebp%26s%3Df70db0b1d63cfb8e4f3366e88a9424ea887bfc38&f=1&nofb=1&ipt=12cd5ed73f3e815e18650456726a82a41fc9d737bf52ae20329fbf59645cfece) |
 
-A subsequent revolution in the 1990s came from discoveries in China’s Liaoning province. Fossils of *Sinosauropteryx* in 1996 showed filamentous structures now interpreted as primitive feathers — evidence that many theropod dinosaurs had integumentary coverings previously unsuspected. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Sinosauropteryx?utm_source=chatgpt.com))
+A subsequent revolution in the 1990s came from discoveries in China’s Liaoning province. Fossils of *Sinosauropteryx* in 1996 showed filamentous structures now interpreted as primitive feathers — evidence that many theropod dinosaurs had integumentary coverings previously unsuspected. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Sinosauropteryx))
 
 This finding expanded the scientific picture:
 
@@ -47,8 +47,7 @@ Modern genetic and developmental research supports the idea that **feathers and 
 
 Another line of research has identified specific chicken genes involved in the fine morphogenesis of feather structures, such as a newly described factor (PBCF) that plays a role in forming the **branched barbules essential to pennaceous feathers** — a level of detail that underscores how feather complexity can be incrementally shaped by conserved genetic pathways that distinguish feathers from scales. These genetic insights reinforce the view that feathers are **highly modified scales at the developmental level**, and that the evolutionary transition from “scales only” to diverse feather types is achievable through relatively small shifts in developmental regulation. ([Okayama University](https://www.science.okayama-u.ac.jp/news/news_id20250123-1.html?utm_source=chatgpt.com))
 
-![inducing scales and feathers](https://pubmed.ncbi.nlm.nih.gov/37196093/#&gid=article-figures&pid=fig-2-uid-1)
-
+[View inducing scales and feathers figure](https://pubmed.ncbi.nlm.nih.gov/37196093/#&gid=article-figures&pid=fig-2-uid-1)
 
 
 ---
