@@ -1,5 +1,7 @@
 # Metapaleontology: How We Make and Remake the Past — and Ourselves
 
+[![Paradigm Shifts](https://img.youtube.com/vi/M4oOxADWYF0/0.jpg)](https://www.youtube.com/watch?v=M4oOxADWYF0)
+
 ## Introduction — Facts Are Not Self‑Evident
 
 Science is often portrayed as a linear accumulation of facts. In reality, what counts as a “fact” — what is accepted as true — frequently depends on the **theoretical frameworks, methodological tools, and cultural assumptions scientists use**. This is precisely what *metapaleontology* explores: the *process* by which paleontology generates, tests, and revises claims about extinct life, and how those processes reveal the pliability of fact itself.
@@ -49,6 +51,8 @@ This is *metapaleontology in action*: challenging the *inference rules* rather t
 ---
 
 ## 4. Paleoart, Evidence, and Speculation — All Yesterdays
+
+![All Yesterdays](https://upload.wikimedia.org/wikipedia/en/thumb/0/00/All_Yesterdays_cover.jpg/250px-All_Yesterdays_cover.jpg)
 
 Some paleoartists and researchers have taken these critiques further. The book *All Yesterdays* (2012) deliberately experimented with reconstructions that incorporate **plausible soft tissues, behaviors, and integumentary diversity** grounded in what we *do* see in living animals, not just what is preserved in fossils. ([en.wikipedia.org](https://en.wikipedia.org/wiki/All_Yesterdays?utm_source=chatgpt.com))
 
