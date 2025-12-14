@@ -1,19 +1,19 @@
-# Metapaleontology: How We Make and Remake the Past — and Ourselves
+# Metapaleontology: How We Make and Remake the Past ; and Ourselves
 
 
 [![Paradigm Shifts](https://img.youtube.com/vi/M4oOxADWYF0/0.jpg)](https://www.youtube.com/watch?v=M4oOxADWYF0)
 
 [The duck rabbit tango introduces Paradigm shifts.. What is a Paradigm Shift?](https://en.wikipedia.org/wiki/Paradigm_shift)
 
-## Introduction — Facts Are Not Self‑Evident
+## Introduction ; Facts Are Not Self‑Evident
 
-Science is often portrayed as a linear accumulation of facts. In reality, what counts as a “fact” — what is accepted as true — frequently depends on the **theoretical frameworks, methodological tools, and cultural assumptions scientists use**. This is precisely what *metapaleontology* explores: the *process* by which paleontology generates, tests, and revises claims about extinct life, and how those processes reveal the pliability of fact itself.
+Science is often portrayed as a linear accumulation of facts. In reality, what counts as a “fact”, what is accepted as true, frequently depends on the **theoretical frameworks, methodological tools, and cultural assumptions scientists use**. This is precisely what *metapaleontology* explores: the *process* by which paleontology generates, tests, and revises claims about extinct life, and how those processes reveal the pliability of fact itself.
 
 A classic formulation of this idea comes from philosophy of science: **Kuhn’s concept of a “paradigm shift,”** where core assumptions and frameworks in a discipline are radically reconfigured, not merely refined. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Paradigm_shift?utm_source=chatgpt.com))
 
 ---
 
-## 1. From Languid Lizards to Dynamic Beasts — The Dinosaur Renaissance
+## 1. From Languid Lizards to Dynamic Beasts - The Dinosaur Renaissance
 
 | Languid Reptiles | → | Dynamic Dinosaur |
 |-----------------|---|----------------|
