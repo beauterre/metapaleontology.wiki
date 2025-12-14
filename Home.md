@@ -5,7 +5,7 @@
 
 [The duck rabbit tango introduces Paradigm shifts.. What is a Paradigm Shift?](https://en.wikipedia.org/wiki/Paradigm_shift)
 
-## Introduction ; Facts Are Not Self‑Evident
+## Introduction: Facts Are Not Self‑Evident
 
 Science is often portrayed as a linear accumulation of facts. In reality, what counts as a “fact”, what is accepted as true, frequently depends on the **theoretical frameworks, methodological tools, and cultural assumptions scientists use**. This is precisely what *metapaleontology* explores: the *process* by which paleontology generates, tests, and revises claims about extinct life, and how those processes reveal the pliability of fact itself.
 
