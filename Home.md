@@ -1,6 +1,9 @@
 # Metapaleontology: How We Make and Remake the Past — and Ourselves
 
+
 [![Paradigm Shifts](https://img.youtube.com/vi/M4oOxADWYF0/0.jpg)](https://www.youtube.com/watch?v=M4oOxADWYF0)
+
+[The duck rabbit tango introduces Paradigm shifts.. What is a Paradigm Shift?](https://en.wikipedia.org/wiki/Paradigm_shift)
 
 ## Introduction — Facts Are Not Self‑Evident
 
@@ -12,6 +15,10 @@ A classic formulation of this idea comes from philosophy of science: **Kuhn’s 
 
 ## 1. From Languid Lizards to Dynamic Beasts — The Dinosaur Renaissance
 
+| Languid Reptiles | → | Dynamic Dinosaur |
+|-----------------|---|----------------|
+| ![Languid Reptile](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F4xvLWJexnsNJWWfyNpvZKL.jpg&f=1&nofb=1&ipt=1c58cc05edccd48d17ed6d1e17b8653b5b0b14b4f9859b1c3c599672f815ab3b) | → | ![Laelaps reconstruction by Charles Knight, 1897](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Laelaps-Charles_Knight-1897.jpg/1280px-Laelaps-Charles_Knight-1897.jpg) |
+
 For much of the 20th century, dinosaurs were reconstructed as **sluggish, cold‑blooded reptiles** — a view reinforced by museum mounts, early reconstructions, and comparisons to living lizards.  
 
 This changed in the late 1960s–1970s with a scientific and aesthetic movement called the **Dinosaur Renaissance**. Paleontologists like *John Ostrom* and *Robert Bakker* challenged the old reptilian model. Ostrom’s work on the active, bird‑like predator *Deinonychus* and Bakker’s writings and reconstructions argued that dinosaurs were **active, possibly warm‑blooded animals** more like birds and mammals than modern reptiles. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Dinosaur_renaissance?utm_source=chatgpt.com))
@@ -21,6 +28,10 @@ This was not merely a new painting style — it was a **paradigm shift** that re
 ---
 
 ## 2. Feathers, Birds, and the Dinosaur–Bird Continuum
+
+| Early scaly Pterosaur | → | Feathered Dinosaur |
+|-----------------------|---|------------------|
+| ![Early dinosaur reconstruction](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.guim.co.uk%2Fimg%2Fmedia%2F391b6cd656197bc884924c65f5e3c4f7eeffe7a3%2F0_101_1954_1173%2Fmaster%2F1954.jpg%3Fwidth%3D1200%26height%3D1200%26quality%3D85%26auto%3Dformat%26fit%3Dcrop%26s%3D1c07e57c4b2dac3aaf966231eaf1c68e&f=1&nofb=1&ipt=934ba9ffdc4a92523968d6137630ef5355125e79f48e99447969a198449515f5) | → | ![Feathered dinosaur reconstruction](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpreview.redd.it%2Freconstruction-of-sinosauropteryx-prima-the-first-feathered-v0-oyn1y63if7ta1.jpg%3Fwidth%3D2000%26format%3Dpjpg%26auto%3Dwebp%26s%3Df70db0b1d63cfb8e4f3366e88a9424ea887bfc38&f=1&nofb=1&ipt=12cd5ed73f3e815e18650456726a82a41fc9d737bf52ae20329fbf59645cfece) |
 
 A subsequent revolution in the 1990s came from discoveries in China’s Liaoning province. Fossils of *Sinosauropteryx* in 1996 showed filamentous structures now interpreted as primitive feathers — evidence that many theropod dinosaurs had integumentary coverings previously unsuspected. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Sinosauropteryx?utm_source=chatgpt.com))
 
