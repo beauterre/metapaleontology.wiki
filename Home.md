@@ -49,6 +49,9 @@ Another line of research has identified specific chicken genes involved in the f
 
 ![Inducing scales and feathers](https://github.com/beauterre/metapaleontology/raw/main/sciadv.adg9619-f2.jpg)
 
+Further reading:
+- https://dino-world.com/painting-dinosaurs-with-feathers-before-feathers-were-confirmed-3-10698/
+
 
 ---
 
