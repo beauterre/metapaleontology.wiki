@@ -19,7 +19,12 @@ Modern research in **epigenetics** has shown that certain environmental effects 
 
 These findings do not resurrect Lamarck’s mechanism exactly, but they **vindicate the idea that environmental factors can influence traits across generations**, demonstrating that inheritance can be more flexible than originally assumed.
 
-# Lamarck vs Darwin, on the fashions of science
-https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.03J_X8YUKCn78B3oQWi2sQHaFj%3Fcb%3Ducfimg2%26pid%3DApi%26ucfimg%3D1&f=1&ipt=33fd98fb1474539d738240070fea02cea110c70aa8ad2ed5633a8fd9156e35f0
-Despite the ingenuity of his ideas, Lamarck was **ridiculed by many of his contemporaries**, while Charles Darwin quickly became the scientific darling of the 19th century. Darwin’s theory of natural selection was celebrated, widely disseminated, and integrated into textbooks, museums, and public imagination. As a result, **generations came to view evolution primarily through a Darwinian lens**, and Lamarckian ideas were dismissed as outdated or fanciful. This illustrates how **scientific “fashion” can shape the perception of truth**: the first compelling explanation to gain cultural and institutional traction often dominates, regardless of later evidence, leaving alternative insights underappreciated until new methodologies, like epigenetics, reveal their relevance.  
+## Lamarck vs Darwin: The Fashions of Science
+
+![Lamarck vs Darwin](https://github.com/beauterre/metapaleontology/raw/main/lamarck-darwin.png)
+
+Despite the ingenuity of his ideas, Lamarck was **ridiculed by many of his contemporaries**, while Charles Darwin quickly became the scientific darling of the 19th century. Darwin’s theory of natural selection was celebrated, widely disseminated, and integrated into textbooks, museums, and public imagination. As a result, **generations came to view evolution primarily through a Darwinian lens**, and Lamarckian ideas were dismissed as outdated or fanciful. 
+
+This illustrates how **scientific “fashion” can shape the perception of truth**: the first compelling explanation to gain cultural and institutional traction often dominates, regardless of later evidence, leaving alternative insights underappreciated until new methodologies, like epigenetics, reveal their relevance.
+
 
