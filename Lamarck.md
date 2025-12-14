@@ -78,3 +78,15 @@ Scientists typically distinguish between:
 However, it is worth noting that the discovery of epigenetics and some of the initial skepticism surrounding it may reflect a **residual bias rooted in the historical Lamarck–Darwin conflict**. For over a century, Lamarckian ideas were dismissed as naïve or fanciful, while Darwinian natural selection became the scientific orthodoxy. This longstanding **favoritism for Darwinian explanations** may have influenced how quickly the scientific community accepted epigenetic phenomena as legitimate contributors to inheritance. 
 
 In education, these biases persist even longer. Textbooks are mostly composed from other textbooks, and new research seeps in slowly. As a result, students often **learn a lagging version of science**, where outdated interpretations linger and the pace of scientific discovery is not reflected. In many ways, conventional education is **education in ignorance**, constrained by the cumulative inertia of prior interpretations. This illustrates how the **social memory of earlier debates continues to shape which findings are embraced or resisted**, leaving subtle but persistent traces on contemporary understanding.
+
+| Year | Figure / Event | Idea | Reception / Resistance |
+|------|----------------|------|----------------------|
+| 1744–1829 | Jean-Baptiste Lamarck | Traits acquired during an organism's lifetime can be inherited | Ridiculed by contemporaries; overshadowed by early naturalists favouring fixity of species |
+| 1859 | Charles Darwin | Natural selection | Celebrated and widely adopted; became the dominant paradigm, Lamarckian ideas dismissed |
+| Late 19th – early 20th c. | Mendelian genetics rediscovered | Inheritance based on discrete genes | Further marginalised Lamarckian inheritance; epigenetic effects unknown |
+| Mid 20th c. | Neo-Darwinism / Modern Synthesis | Evolution explained via mutation, selection, drift | Lamarckian ideas considered obsolete; focus on DNA sequence changes |
+| 1990s | Discovery of Sinosauropteryx, filamentous feathers | Evidence for environmental influence on phenotypes | Not directly linked to epigenetics; early insights on developmental plasticity |
+| 2000s | Early epigenetics research (DNA methylation, histone modification) | Environment can affect gene expression across generations | Skepticism in mainstream biology; seen as minor or anecdotal effect |
+| 2010s | Accumulating mammalian and plant studies | Transgenerational epigenetic inheritance | Slowly gaining acceptance; cautious recognition of “neo-Lamarckian” flavour |
+| 2020s | Chicken embryo studies and broader epigenetics | Developmental pathways can be influenced by environment and partially inherited | Wider recognition, yet resistance persists; educational lag ensures misconceptions endure |
+
