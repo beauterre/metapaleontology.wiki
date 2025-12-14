@@ -13,20 +13,17 @@ A classic formulation of this idea comes from philosophy of science: **Kuhn’s 
 
 ---
 
-## INTRODUCTION
+## Introduction
 
 ### Classic Iguanodon Reconstruction
 
-One of the earliest dinosaur reconstructions, showcased in **London's Crystal Palace** during the Great Exhibition era, depicted *Iguanodon* as a **slow, sprawling quadruped with a horn on its nose**. Based on very incomplete fossils, this reconstruction reflected the best interpretation available at the time but was **fundamentally inaccurate**. The image became the standard in both scientific and public contexts, persisting for nearly a century in museum displays, textbooks, and popular imagination. It illustrates how **early assumptions in paleontology can linger**, shaping the perception of facts long after evidence begins to accumulate against them.
+One of the earliest dinosaur reconstructions, showcased in **London's Crystal Palace** during the Great Exhibition era, depicted *Iguanodon* as a **slow, sprawling quadruped with a horn on its nose**. Based on very incomplete fossils, this reconstruction reflected the best interpretation available at the time but was **fundamentally inaccurate**. It became the standard in both scientific and public contexts, persisting for nearly a century in museum displays, textbooks and popular imagination. This case illustrates how **early assumptions in paleontology can linger**, shaping perceptions long after evidence begins to accumulate against them.
 
-Iguanodon was famously reconstructed as a **slow, sprawling quadruped**; an interpretation now known to be incorrect. This image illustrates how early paleontologists attempted to assemble fossil skeletons without modern understanding of posture, locomotion, or behavior.
+### The Half-Life of Scientific Facts
 
-## The Half-Life of Scientific Facts
+The Iguanodon timeline shows that each major reconstruction error, such as the sprawling quadrupedal posture, **lingers for decades even after contradictory evidence appears**. Early interpretations become entrenched in textbooks, museum displays and public perception, creating a cultural inertia that slows the adoption of corrected ideas.
 
-As the Iguanodon timeline illustrates, each major reconstruction error—such as the sprawling quadrupedal posture—**lingers for decades, even after evidence begins to accumulate against it**. Early interpretations become entrenched in textbooks, museum displays, and public imagination, creating a “cultural inertia” that slows the adoption of corrected ideas.  
-
-This phenomenon can be thought of as the **half-life of scientific facts**: the time it takes for an outdated or incorrect idea to be replaced by the more accurate understanding. In paleontology, half-lives are long because fossils are incomplete, reconstructions are highly interpretive, and visual depictions influence perception as much as written evidence. Similar dynamics occur across sciences, from medicine to climate modeling, where evidence may accumulate but **old paradigms persist until they are decisively challenged**.
-
+This phenomenon can be described as the **half-life of scientific facts**: the time it takes for an outdated or incorrect idea to be replaced by a more accurate understanding. In paleontology, half-lives are long because fossils are incomplete, reconstructions are highly interpretive and visual depictions influence perception as much as written evidence. Similar dynamics occur across disciplines, from medicine to climate science, where evidence accumulates but **old paradigms persist until decisively challenged**.
 
 
 | Year / Period | Image / Reconstruction | Description / Significance |
