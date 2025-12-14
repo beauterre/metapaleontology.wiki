@@ -57,6 +57,8 @@ Further reading:
 
 ## 3. The Shrink‑Wrapped Dinosaur and the Limits of Osteology
 
+![Shrink-wrapping illustration](https://github.com/beauterre/metapaleontology/raw/main/21812210-0-image-a-4_1575468467811-2566650775.jpg)
+
 Even after feather evidence, many reconstructions — scientific and popular — retained an underlying problem now called the **“shrink‑wrapping” effect**: depicting dinosaur flesh tightly contoured to the skeleton, showing every bone and joint with minimal soft tissue. ([dino-world.com](https://dino-world.com/painting-dinosaurs-with-feathers-before-feathers-were-confirmed-1-10698/?utm_source=chatgpt.com))
 
 This style persists because most fossil evidence is bones, not flesh. But its *pervasiveness* points to a deeper issue in reconstruction: **methodological overconfidence** in how soft tissues relate to bone structure.
