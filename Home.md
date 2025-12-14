@@ -13,6 +13,15 @@ A classic formulation of this idea comes from philosophy of science: **Kuhn’s 
 
 ---
 
+## INTRODUCTION
+
+### Classic Iguanodon Reconstruction
+
+One of the earliest dinosaur reconstructions, Iguanodon was famously reconstructed as a **slow, sprawling quadruped** — an interpretation now known to be incorrect. This image illustrates how early paleontologists attempted to assemble fossil skeletons without modern understanding of posture, locomotion, or behavior.
+
+![Iguanodon old vs new](https://github.com/beauterre/metapaleontology/raw/main/iguanodon_old_vs_new_by_demigod64_dew7req-pre-3157646509.jpg)
+
+
 ## 1. From Languid Lizards to Dynamic Beasts - The Dinosaur Renaissance
 
 | Languid Reptiles | → | Dynamic Dinosaur |
