@@ -17,7 +17,9 @@ A classic formulation of this idea comes from philosophy of science: **Kuhn’s 
 
 ### Classic Iguanodon Reconstruction
 
-One of the earliest dinosaur reconstructions, Iguanodon was famously reconstructed as a **slow, sprawling quadruped** — an interpretation now known to be incorrect. This image illustrates how early paleontologists attempted to assemble fossil skeletons without modern understanding of posture, locomotion, or behavior.
+One of the earliest dinosaur reconstructions, showcased in **London's Crystal Palace** during the Great Exhibition era, depicted *Iguanodon* as a **slow, sprawling quadruped with a horn on its nose**. Based on very incomplete fossils, this reconstruction reflected the best interpretation available at the time but was **fundamentally inaccurate**. The image became the standard in both scientific and public contexts, persisting for nearly a century in museum displays, textbooks, and popular imagination. It illustrates how **early assumptions in paleontology can linger**, shaping the perception of facts long after evidence begins to accumulate against them.
+
+Iguanodon was famously reconstructed as a **slow, sprawling quadruped**; an interpretation now known to be incorrect. This image illustrates how early paleontologists attempted to assemble fossil skeletons without modern understanding of posture, locomotion, or behavior.
 
 ## The Half-Life of Scientific Facts
 
